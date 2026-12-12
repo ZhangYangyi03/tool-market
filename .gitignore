@@ -40,3 +40,7 @@ boot_test.py
 eval_retrieval*.py
 *.bak
 *.bak_vs
+
+# 备份命名带日期/后缀的变体（*.bak 已覆盖不到）
+*.bak_*
+*.bak-*
